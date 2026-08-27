@@ -1,0 +1,114 @@
+================================================================
+MUNEEBUR REHMAN — PORTFOLIO DEPLOY GUIDE (GitHub Pages)
+Folder ready: D:\Programming\Profile\deploy\
+================================================================
+
+YOU HAVE READY:
+  deploy/
+  ├── index.html  (main portfolio - wired to formsubmit.co)
+  ├── style.css
+  ├── script.js   (fixed Lenis + formsubmit AJAX)
+  ├── photo.png
+  ├── og-image.jpg (1200x630 social card)
+  ├── profile.html
+  ├── llms.txt
+  ├── MUNEEBUR-REHMAN_Resume_v3_Minimal_2026.pdf
+  ├── README.md
+  └── .nojekyll
+
+================================================================
+METHOD A — NO CODE, JUST WEBSITE (EASIEST - RECOMMENDED)
+================================================================
+
+1. CREATE THE REPO
+   - Go to github.com -> Login -> Top-right "+" -> New repository
+   - Repository name: muneebur-rehman.github.io
+     (must be exactly YOUR_USERNAME.github.io for user site)
+   - Set Public -> UNCHECK "Add README" -> Create repository
+
+2. UPLOAD deploy CONTENTS
+   - On the empty repo page click "uploading an existing file"
+   - Open D:\Programming\Profile\deploy in File Explorer
+   - Select ALL files INSIDE deploy (Ctrl + A):
+     index.html, style.css, script.js, photo.png, og-image.jpg,
+     profile.html, llms.txt, MUNEEBUR-REHMAN_Resume_v3_Minimal_2026.pdf, .nojekyll
+   - DRAG THEM into the GitHub upload area
+     (Do NOT drag the deploy folder itself, only its contents)
+   - Leave branch as main -> Commit changes
+
+3. TURN ON PAGES
+   - Repo -> Settings -> Left menu "Pages"
+   - Source: Deploy from a branch
+   - Branch: main / (root) -> Save
+   - Wait 1-2 min -> Refresh -> Top will show:
+     Your site is live at https://muneebur-rehman.github.io/
+
+   Note: If your GitHub username is different, URL will be
+   https://YOUR_USERNAME.github.io/ - that is normal.
+   To use muneebur-rehman.github.io your username must be muneebur-rehman.
+
+================================================================
+METHOD B — WITH GIT (PowerShell - For developers)
+================================================================
+
+1. Open PowerShell in deploy folder:
+   cd D:\Programming\Profile\deploy
+
+2. Run these commands (replace YOUR_USERNAME with your GitHub username):
+
+   git init
+   git add .
+   git commit -m "Deploy portfolio"
+   git branch -M main
+   git remote add origin https://github.com/YOUR_USERNAME/muneebur-rehman.github.io.git
+   git push -u origin main
+
+   It will ask for GitHub login (use Personal Access Token as password,
+   not account password).
+
+3. Then do Step 3 from Method A to enable Pages (if not auto-enabled).
+
+TO UPDATE LATER:
+  Edit files in D:\Programming\Profile -> copy again to deploy ->
+  git add . -> git commit -m "update" -> git push
+
+================================================================
+4. VERIFY AFTER LIVE
+================================================================
+
+1. Open https://muneebur-rehman.github.io/ -> check photo, CSS, scroll
+2. Test form:
+   Fill Name / Email / Message -> Send
+   -> Check muneebraheman@gmail.com inbox
+   -> Click verification link from formsubmit.co (FIRST TIME ONLY)
+   -> Submit again -> should now arrive instantly
+   -> Check Spam folder first time, mark Not spam
+3. Check social card: https://www.opengraph.xyz/ -> paste your URL
+   -> should show og-image.jpg
+4. Check https://muneebur-rehman.github.io/llms.txt loads
+
+IF YOU SEE 404 / CSS BROKEN:
+  - Ensure files are in repo ROOT, not inside a deploy subfolder
+  - Ensure .nojekyll is in root
+  - Hard refresh Ctrl + Shift + R
+
+================================================================
+FORM DETAILS (formsubmit.co - FREE, NO SIGNUP)
+================================================================
+
+- Current form action: https://formsubmit.co/muneebraheman@gmail.com
+- Cost: Free forever, unlimited submissions
+- First submit needs verification click in Gmail, then all future
+  messages land directly in Gmail (table format)
+- Hidden fields: _subject, _captcha=false, _template=table, _honey (spam trap)
+
+To hide email later, swap to Formspree:
+  action="https://formspree.io/f/YOUR_FORM_ID" (private ID, no email in HTML)
+
+================================================================
+NEED HELP?
+================================================================
+If upload fails, try Method A again or tell me your repo URL and
+I can prepare the git push for you.
+
+================================================================

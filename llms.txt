@@ -1,0 +1,36 @@
+# Muneebur Rehman — llms.txt
+
+> Python Developer — Computer Science graduate (RGPV Bhopal), Python-first. Academic E-Learning Platform. Open to Junior/Python Developer roles.
+
+## Profile
+- Name: Muneebur Rehman
+- Role: Python Developer / Junior Software Developer (seeking first professional dev role)
+- Focus: Python • Web Development • Automation • MySQL/SQL
+- Location: India — open to relocation & remote
+- Links: https://muneebur-rehman.github.io/ — https://linkedin.com/in/muneebur-rehman
+
+## What I Do
+- Python scripting, web and automation (current focus). Academic foundation in Java Servlets/JSP + MySQL via E-Learning Platform (auth, enrollment, video lectures & notes, progress tracking, responsive frontend, SDLC/OOP).
+
+## Proof
+- Portfolio (this site): HTML/CSS/JS, Lenis + Framer Motion, glassmorphism — Live
+- python-practice: Small Python utilities — Building
+- E-Learning Platform: Academic build, code available via contact form
+
+## Education
+- B.Tech — Computer Science & Engineering, Technocrats Institute of Technology Advance, RGPV Bhopal — Aug 2019–Dec 2023 — 78% First Division
+
+## Experience (Operations — separate from dev)
+- Office Assistant, Ideal English Primary School (Dec 2025–Present)
+- Senior Computer Operator, Sufi Computer & Kiosk Center (May 2024–Present)
+- Senior Computer Operator, Al-Burhan Stationary (Aug 2020–Sep 2022)
+- Computer Operator, Computech Center (Apr 2014–Jul 2018)
+
+## Contact
+- Use the contact form on https://muneebur-rehman.github.io/#contact — I reply within 24h via LinkedIn/email. No email displayed to reduce spam.
+- LinkedIn: https://linkedin.com/in/muneebur-rehman
+
+## Hiring FAQ
+- Q: Java or Python? A: Python-first. Java was academic.
+- Q: Available? A: Yes, actively seeking Junior/Python Developer roles, open to remote/relocation.
+- Q: Code access? A: Via contact form.
