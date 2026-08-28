@@ -4,7 +4,7 @@
 
 ## Profile
 - Name: Muneebur Rehman
-- Role: Junior Software Developer / Python Developer (seeking first professional dev role)
+- Role: Junior Software Developer / Python Developer
 - Focus: Python • Web Development • SQL • Automation • MySQL
 - Location: India — open to relocation & remote
 - Links: https://muhib159.github.io/muneebur-rehman.github.io/ — https://linkedin.com/in/muneebur-rehman — https://github.com/Muhib159
@@ -14,20 +14,20 @@
 
 ## Proof
 - Portfolio (this site): Responsive HTML/CSS/JavaScript portfolio — Live at https://muhib159.github.io/muneebur-rehman.github.io/
-- Python Utilities & Automation: Small Python utilities and automation scripts — Building
+- Currently building practical Python projects.
 - E-Learning Platform: Academic build (Java Servlets/JSP + MySQL + HTML/CSS/JS) — authentication, enrollment, video lectures & notes, progress tracking, database integration
 
 ## Education
 - B.Tech — Computer Science & Engineering, Technocrats Institute of Technology Advance, RGPV Bhopal — Aug 2019–Dec 2023 — 78% First Division
 
-## Experience (Operations — separate from dev)
+## Experience
 - Office Assistant, Ideal English Primary School (Dec 2025–Present)
 - Senior Computer Operator, Sufi Computer & Kiosk Center (May 2024–Nov 2025)
 - Senior Computer Operator, Al-Burhan Stationary (Aug 2020–Sep 2022)
 - Computer Operator, Computech Center (Apr 2014–Jul 2018)
 
 ## Contact
-- Use the contact form on https://muhib159.github.io/muneebur-rehman.github.io/#contact — I reply within 24h via LinkedIn/email. No email displayed to reduce spam.
+- Use the contact form on https://muhib159.github.io/muneebur-rehman.github.io/#contact or connect via LinkedIn.
 - LinkedIn: https://linkedin.com/in/muneebur-rehman
 
 ## Hiring FAQ
