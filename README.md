@@ -4,7 +4,7 @@
 
 > Computer Science graduate (B.Tech CSE — RGPV Bhopal) focused on **Python development**, web technologies, SQL and automation. Built an academic **E-Learning Platform** using Java, MySQL, Servlets/JSP and responsive web technologies. Seeking **Junior Software Developer / Python-focused** opportunities in India, with openness to remote work and relocation.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-14B8A6?style=for-the-badge&logo=google-chrome&logoColor=white)](https://muneebur-rehman.github.io/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-14B8A6?style=for-the-badge&logo=google-chrome&logoColor=white)](https://muhib159.github.io/muneebur-rehman.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-muneebur--rehman-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/muneebur-rehman)
 [![Python](https://img.shields.io/badge/Python-Focus-3776AB?style=for-the-badge&logo=python&logoColor=white)](#tech-stack)
 [![Available](https://img.shields.io/badge/Available-For_Hire-22C55E?style=for-the-badge)](#contact)
@@ -132,7 +132,7 @@ Technocrats Institute of Technology Advance, RGPV — Bhopal
 
 **Junior Software Developer / Python-focused opportunities**
 
-- **Portfolio:** https://muneebur-rehman.github.io/
+- **Portfolio:** https://muhib159.github.io/muneebur-rehman.github.io/
 - **LinkedIn:** https://linkedin.com/in/muneebur-rehman
 - **Location:** India
 - **Availability:** Remote & Relocation
